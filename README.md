@@ -1,0 +1,1 @@
+A simple OCR bot that extracts text from images and stores the results.
